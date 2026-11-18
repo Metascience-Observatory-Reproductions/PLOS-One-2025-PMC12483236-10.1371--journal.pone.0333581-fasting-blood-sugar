@@ -44,6 +44,8 @@ statement says "All relevant data are within the paper and its Supporting Inform
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 np.random.standard_normal(301)                      # 301 draws that no sheet column uses
 for group, n, mean, sd in (("MASLD", 100, 112.61, 17.42), ("Control", 99, 92.04, 7.84)):
